@@ -18,5 +18,5 @@
 | Senior || Senior || Senior || Senior
 |- style="text-align: center;"
 ! Dwarf Version
-| Grumpy || Sneezy || Sleepy || Whistle-y
+| Sleepy || Sneezy || Happy || Whistle-y
 |}
