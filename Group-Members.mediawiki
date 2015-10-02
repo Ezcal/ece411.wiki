@@ -1,0 +1,22 @@
+{| class="wikitable" style="border-spacing: 2px; border: 1px solid darkgray;"
+! style="width: 140px;" | Information
+! style="width: 140px;" | Miguel Garcia
+! style="width: 140px;" | Sabin Maharjan
+! style="width: 140px;" | Christina Nelson
+! style="width: 140px;" | Calhoun Zabel
+|-
+! Picture
+| [[File:MiguelGarciaProfile.png|120px|Miguel Garcia]]
+| [[File:SabinMaharjanProfile.png|120px|Sabin Maharjan]]
+| [[File:ChristinaNelsonProfile.png|120px|Christina Nelson]]
+| [[File:CalhounZabelProfile.png|120px|Calhoun Zabel]]
+|- style="text-align: center;"
+! Discipline
+| Electrical Engineering || Electrical Engineering || Electrical Engineering || Electrical Engineering
+|- style="text-align: center;"
+! Standing
+| Senior || Senior || Senior || Senior
+|- style="text-align: center;"
+! Dwarf Version
+| Grumpy || Sneezy || Sleepy || Whistle-y
+|}
