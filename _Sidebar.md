@@ -1,5 +1,5 @@
-* Product Design Specification
-* Timeline
-* Bill of Materials
+* [[Product Design Specification]]
+* [[Timeline]]
+* [[Bill of Materials]]
 * [[Files]]
 * [[Group Members]]
