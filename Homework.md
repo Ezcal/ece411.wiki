@@ -17,7 +17,67 @@ Requirement checklist:
 * Enclosure will be 3D printed
 
 The Decision Matrix we used is shown below:
-
+{| {{table}}
+| align="center" style="background:#f0f0f0;"|'''Miguel's Scores'''
+| align="center" style="background:#f0f0f0;"|''''''
+| align="center" style="background:#f0f0f0;"|''''''
+| align="center" style="background:#f0f0f0;"|''''''
+| align="center" style="background:#f0f0f0;"|''''''
+| align="center" style="background:#f0f0f0;"|''''''
+| align="center" style="background:#f0f0f0;"|''''''
+|-
+| ||Ease||Cost||Interest/Fun||Usefulness||Impressiveness||Totals
+|-
+| Laser Trip Wire System||||||||||||0
+|-
+| Pulse (Heart) Monitor||5||4||5||5||5||24
+|-
+| Fingerprint Door Lock||4||3||4||4||4||19
+|-
+| Two-Axis Level and Plumb-bob||4||4||2||4||2||16
+|-
+| ||||||||||||
+|-
+| Sabin's Scores||||||||||||
+|-
+| ||Ease||Cost||Interest/Fun||Usefulness||Impressiveness||Totals
+|-
+| Laser Trip Wire System||||||||||||0
+|-
+| Pulse (Heart) Monitor||4||4||2.5||4||3||17.5
+|-
+| Fingerprint Door Lock||4||5||3.5||4||4||20.5
+|-
+| Two-Axis Level and Plumb-bob||4||4||3.5||3||3||17.5
+|-
+| ||||||||||||
+|-
+| Christina's Scores||||||||||||
+|-
+| ||Ease||Cost||Interest/Fun||Usefulness||Impressiveness||Totals
+|-
+| Laser Trip Wire System||||||||||||0
+|-
+| Pulse (Heart) Monitor||3||3||3||4||4||17
+|-
+| Fingerprint Door Lock||3||3||3||4||3||16
+|-
+| Two-Axis Level and Plumb-bob||3||4||4||4||3||18
+|-
+| ||||||||||||
+|-
+| Cal's Scores||||||||||||
+|-
+| ||Ease||Cost||Interest/Fun||Usefulness||Impressiveness||Totals
+|-
+| Laser Trip Wire System||3||4||3||3||2||15
+|-
+| Pulse (Heart) Monitor||4||3||2||3||2||14
+|-
+| Fingerprint Door Lock||2||2||4||4||4||16
+|-
+| Two-Axis Level and Plumb-bob||3.5||3||5||5||3||19.5
+|}
 
 
 ***
