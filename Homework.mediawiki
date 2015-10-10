@@ -16,7 +16,7 @@ Requirement checklist:
 * Will be built by our hands
 * Enclosure will be 3D printed
 
-The Decision Matrix we used is here:
+We used a decision matrix with the relevant categories constituting a "good" project. The project with the highest score was chosen. The Decision Matrix we used follows.
 {| class="wikitable"
 | align="center" style="background:#f0f0f0;"|'''Miguel's Scores'''||||||||||||
 |-
