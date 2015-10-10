@@ -9,7 +9,7 @@
 | [[File:MiguelGarciaProfile.png|120px|Miguel Garcia]]
 | [[File:SabinMaharjanProfile.png|120px|Sabin Maharjan]]
 | [[File:ChristinaNelsonProfile.png|120px|Christina Nelson]]
-| [[File:CalhounZabelProfile.png|120px|Calhoun Zabel]]
+| [[https://cloud.githubusercontent.com/assets/14936215/10409426/8ce94e02-6ed4-11e5-9382-7df0fd742aec.PNG|120px|Calhoun Zabel]]
 |- style="text-align: center;"
 ! Discipline
 | Electrical Engineering || Electrical Engineering || Electrical Engineering || Electrical Engineering
