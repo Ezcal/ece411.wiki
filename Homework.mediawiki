@@ -102,6 +102,6 @@ Your text here
 
 
 ----
-== Previous Homework Assignments: ==
+== Previous Homework Assignments ==
 * [[Homework 1]]
 * [[Homework 2]]
