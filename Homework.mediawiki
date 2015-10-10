@@ -20,7 +20,7 @@ The Decision Matrix we used is here:
 {| class="wikitable"
 | align="center" style="background:#f0f0f0;"|'''Miguel's Scores'''||||||||||||
 |-
-|.||'''Ease'''||'''Cost'''||'''Interest/Fun'''||'''Usefulness'''||'''Impressiveness'''||'''Totals'''
+|.||'''Ease'''||'''Cost'''||'''Interest'''||'''Usefulness'''||'''Style'''||'''Totals'''
 |-
 | Laser Trip Wire System||1||3||2||5||3||14
 |-
@@ -34,7 +34,7 @@ The Decision Matrix we used is here:
 |-
 | align="center" style="background:#f0f0f0;"|'''Sabin's Scores'''||||||||||||
 |-
-|.||'''Ease'''||'''Cost'''||'''Interest/Fun'''||'''Usefulness'''||'''Impressiveness'''||'''Totals'''
+|.||'''Ease'''||'''Cost'''||'''Interest'''||'''Usefulness'''||'''Style'''||'''Totals'''
 |-
 | Laser Trip Wire System||3||5||2||3||2||15
 |-
@@ -48,7 +48,7 @@ The Decision Matrix we used is here:
 |-
 | align="center" style="background:#f0f0f0;"|'''Christina's Scores'''||||||||||||
 |-
-|.||'''Ease'''||'''Cost'''||'''Interest/Fun'''||'''Usefulness'''||'''Impressiveness'''||'''Totals'''
+|.||'''Ease'''||'''Cost'''||'''Interest'''||'''Usefulness'''||'''Style'''||'''Totals'''
 |-
 | Laser Trip Wire System||2||1||3||2||3||11
 |-
@@ -62,7 +62,7 @@ The Decision Matrix we used is here:
 |-
 | align="center" style="background:#f0f0f0;"|'''Cal's Scores'''||||||||||||
 |-
-|.||'''Ease'''||'''Cost'''||'''Interest/Fun'''||'''Usefulness'''||'''Impressiveness'''||'''Totals'''
+|.||'''Ease'''||'''Cost'''||'''Interest'''||'''Usefulness'''||'''Style'''||'''Totals'''
 |-
 | Laser Trip Wire System||3||4||3||3||2||15
 |-
