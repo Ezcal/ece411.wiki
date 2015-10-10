@@ -72,7 +72,7 @@ The Decision Matrix we used is here:
 |-
 | Digital Level||3.5||3||5||5||3||19.5
 |}
----
+----
 {| class="wikitable"
 |-
 | align="center" style="background:#f0f0f0;"|'''Overall Scores'''
@@ -86,6 +86,21 @@ The Decision Matrix we used is here:
 |-
 | Digital Level||71
 |}
+----
+=== Alternate Idea Paragraphs ===
+'''Laser Tripwire'''
+
+Your text here
+
+'''Pulse Monitor'''
+
+Your text here
+
+'''Fingerprint Door Lock'''
+
+Your text here
+
+
 ----
 == Previous Homework Assignments: ==
 * [[Homework 1]]
