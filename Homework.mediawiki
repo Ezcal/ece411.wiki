@@ -80,7 +80,7 @@ The Decision Matrix we used is here:
 |-
 | Laser Trip Wire System||55
 |-
-| Pulse (Heart) Monitor||71.5
+| Pulse (Heart) Monitor||70.5
 |-
 | Fingerprint Door Lock||69
 |-
