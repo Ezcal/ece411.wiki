@@ -1,4 +1,4 @@
-## Current Homework: Homework 2 - Initial Proposal
+## Current Homework: 2 - Initial Proposal
 ### Product Name TBD: A Digital Level
 The project we have decided to move forward with is a digital level using an accelerometer. The microcontroller will be an Atmel ATmega328. Depending on the inclination of the level when it is placed on a surface, indicator LEDs will be lit up in imitation of the bubble on an analog level. There will be a power switch on the side to turn it on and off, and it will be powered with lithium ion batteries. 
 
@@ -17,6 +17,10 @@ Requirement checklist:
 * Enclosure will be 3D printed
 
 The Decision Matrix we used is shown below:
+
+
+
+***
 
 ### Previous Homework Assignments:
 * [[Homework 1]]
