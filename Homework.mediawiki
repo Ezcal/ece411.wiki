@@ -94,7 +94,12 @@ Your text here
 
 '''Pulse Monitor'''
 
-Your text here
+Pulse sensor will use infrared emitter and detector to detect a pulse from a finger tip. The pulse sensor uses infrared light reflected by the blood from the fingertip. It turns the mechanical pulse action into electrical signal.
+Couple of ways to display the data:
+*Cascade of seven segment display.
+*Graphic wave monitor
+
+source: http://makezine.com/projects/ir-pulse-sensor/
 
 '''Fingerprint Door Lock'''
 
