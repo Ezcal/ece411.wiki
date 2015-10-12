@@ -90,7 +90,7 @@ We used a decision matrix with the relevant categories constituting a "good" pro
 === Alternate Idea Paragraphs ===
 '''Laser Tripwire'''
 
-Your text here
+Team #Sagutinhoun could design and build a Laser Tripwire Alarm that detects objects that cross the laser beam using a photoresistor. If the beam was crossed then the alarm will play an alarm tone through a speaker, and possibly flashing lights. This will be controlled using an Atmel ATMega microcontroller of some variety.
 
 '''Pulse Monitor'''
 
@@ -104,7 +104,7 @@ source: http://makezine.com/projects/ir-pulse-sensor/
 
 '''Fingerprint Door Lock'''
 
-Your text here
+In the Fingerprint Door Lock design, only authorized users are permitted access to a locked room. A user’s fingerprints are initially scanned and recorded onto the fingerprint sensor. When the user wants to access a room, they will scan their fingerprint again, thus creating a second image to compare to the original. The unique patterns of each fingerprint are analyzed and determined if there is a match. The fingerprint sensor is connected to a microcontroller. If the fingerprint image matches the original, the microcontroller will send a signal to a solenoid. The energized solenoid will unlock and the user will be allowed access to the room.
 
 
 ----
