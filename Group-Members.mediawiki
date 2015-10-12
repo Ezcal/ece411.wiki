@@ -6,7 +6,7 @@
 ! style="width: 140px;" | Calhoun Zabel
 |-
 ! Picture
-| [[File:MiguelGarciaProfile.png|120px|Miguel Garcia]]
+| [[https://cloud.githubusercontent.com/assets/14981913/10422684/84b874ca-7072-11e5-847a-c9b7904bb318.jpg|120px|Miguel Garcia]]
 | [[File:SabinMaharjanProfile.png|120px|Sabin Maharjan]]
 | [[File:ChristinaNelsonProfile.png|120px|Christina Nelson]]
 | [[https://cloud.githubusercontent.com/assets/14936215/10409426/8ce94e02-6ed4-11e5-9382-7df0fd742aec.PNG|120px|Calhoun Zabel]]
