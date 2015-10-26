@@ -6,6 +6,8 @@
 
 # PRODUCT DESIGN SPECIFICATION
 
+Miguel Garcia, Sabin Maharjan, Christina Nelson, Calhoun Zabel
+
 Version 2.0
 
 October 26, 2015
