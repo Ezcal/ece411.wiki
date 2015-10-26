@@ -1,6 +1,6 @@
 # Digital Level
 
-[Digital Level PDS (Google Doc) ](https://drive.google.com/open?id=0B84ziWCpDQeQZnlFR2ZrbExCcE0)
+[Digital Level PDS (Google Doc) ](https://docs.google.com/document/d/1r8F5yJCplAQXK-JoktLcxL-l4-QIeKLRRDrXLjhpbwI/edit?usp=sharing)
 
 # Digital Level
 
