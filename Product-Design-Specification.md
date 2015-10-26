@@ -2,8 +2,6 @@
 
 [Digital Level PDS (Google Doc) ](https://docs.google.com/document/d/1r8F5yJCplAQXK-JoktLcxL-l4-QIeKLRRDrXLjhpbwI/edit?usp=sharing)
 
-# Digital Level
-
 # PRODUCT DESIGN SPECIFICATION
 
 Miguel Garcia, Sabin Maharjan, Christina Nelson, Calhoun Zabel
