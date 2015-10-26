@@ -1,5 +1,5 @@
 == Current Homework: 3 - Product Design Specification ==
-[[Pro
+[[Product Design Specification]]
 
 ----
 == Previous Homework Assignments ==
