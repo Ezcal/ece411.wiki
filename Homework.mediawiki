@@ -5,4 +5,4 @@
 == Previous Homework Assignments ==
 * [[Homework 1]]
 * [[Homework 2]]
-* [[Homework 3]]
+* [[Project Design Specification||Homework 3]]
