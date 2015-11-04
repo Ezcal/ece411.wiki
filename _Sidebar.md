@@ -1,6 +1,6 @@
 * [[Product Design Specification]]
 * [[Homework]]
-* [[Timeline]]
+* [[Project Schedule]]
 * [[Bill of Materials]]
 * [[Files]]
 * [[Group Members]]
