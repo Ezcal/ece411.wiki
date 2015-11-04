@@ -1,7 +1,8 @@
-== Current Homework: 3 - Product Design Specification ==
-[[Product Design Specification]]
+== Current Homework: 4 - Project Schedule ==
+[[Project Schedule]]
 
 ----
 == Previous Homework Assignments ==
 * [[Homework 1]]
 * [[Homework 2]]
+* [[Homework 3]]
