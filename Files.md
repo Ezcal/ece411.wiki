@@ -1,7 +1,7 @@
 # All files for this project can be found here
 
 ## Schematics
-[[Mainboard Schematic | https://drive.google.com/file/d/0B6rKhpW_d-gnX0c0Q2NVRW5oNUk/view?usp=sharing]]
+[[Mainboard Schematic | https://drive.google.com/file/d/0B6rKhpW_d-gnckpqRV9SdWV2Q0U/view?usp=sharing]]
 
 [[LED Board Schematic | https://drive.google.com/file/d/0B6rKhpW_d-gnYTRjc0ZPS1pBSWc/view?usp=sharing]]
 ## CAD 
