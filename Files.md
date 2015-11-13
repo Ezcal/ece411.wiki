@@ -1,9 +1,9 @@
 # All files for this project can be found here
 
 ## Schematics
-[[Mainboard Schematic | https://drive.google.com/file/d/0B6rKhpW_d-gnckpqRV9SdWV2Q0U/view?usp=sharing]]
+[Mainboard Schematic](Digital_Level_Mainboard_T01_v2.sch)
 
-[[LED Board Schematic | https://drive.google.com/file/d/0B6rKhpW_d-gnYTRjc0ZPS1pBSWc/view?usp=sharing]]
+[[LED Board Schematic | /ece411/eagle/Digital_Level_LEDboard_T01_v2.sch]]
 ## CAD 
 [[https://cloud.githubusercontent.com/assets/14936215/11129477/63492b88-8934-11e5-94a9-6bd34f246856.PNG]]
 
