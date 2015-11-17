@@ -6,4 +6,5 @@
 * [[Homework 1]]
 * [[Homework 2]]
 * [[Product Design Specification|Homework 3]]
-*[[Design Level|Homework5]]
+* [[Project Schedule|Homework 4]]
+* [[Design Level|Homework5]]
