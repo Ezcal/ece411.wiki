@@ -2,5 +2,6 @@
 * [[Homework]]
 * [[Project Schedule]]
 * [[Bill of Materials]]
+* [[System Design and Modeling]]
 * [[Files]]
 * [[Group Members]]
