@@ -1,5 +1,5 @@
-== Current Homework: 4 - Project Schedule ==
-[[Project Schedule]]
+== Current Homework: 5 - System Design/Modeling ==
+[[System Design and Modeling]]
 
 ----
 == Previous Homework Assignments ==
@@ -7,4 +7,4 @@
 * [[Homework 2]]
 * [[Product Design Specification|Homework 3]]
 * [[Project Schedule|Homework 4]]
-* [[Design Level|Homework 5]]
+* [[System Design and Modeling|Homework 5]]
