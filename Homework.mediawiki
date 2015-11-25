@@ -1,5 +1,5 @@
-== Current Homework: 5 - System Design/Modeling ==
-[[System Design and Modeling]]
+== Current Homework: 6 - Test Plan ==
+[[Test Plan]]
 
 ----
 == Previous Homework Assignments ==
@@ -8,3 +8,4 @@
 * [[Product Design Specification|Homework 3]]
 * [[Project Schedule|Homework 4]]
 * [[System Design and Modeling|Homework 5]]
+* [[Test Plan|Homework 6]]
