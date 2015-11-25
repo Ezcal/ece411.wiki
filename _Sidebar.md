@@ -3,5 +3,6 @@
 * [[Bill of Materials]]
 * [[System Design and Modeling]]
 * [[Files]]
+* [[Test Plan]]
 * [[Group Members]]
 * [[Homework]]
