@@ -1,4 +1,4 @@
-# All files for this project can be found here
+# Eagle Files
 
 ## Schematics
 [[Mainboard Schematic | https://drive.google.com/file/d/0B6rKhpW_d-gnc2N1TnVydFZDYms/view?usp=sharing]]
