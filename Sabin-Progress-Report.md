@@ -1,14 +1,14 @@
 **Week: 10/18 - 10/24**
 
 What I did:
--Reading datasheet for Analog to Digital Converter 
--Started code draft for the ADC 
+* Reading datasheet for Analog to Digital Converter 
+* Started code draft for the ADC 
 
 What’s next?
--Testing of the Accelerometer with the code
+* Testing of the Accelerometer with the code
 
 Road Block:
--Debugging of code 
+* Debugging of code 
 
 **Week: 10/25 – 10/31**
 
