@@ -1,20 +1,17 @@
 **Week: 10/18 - 10/24**
 
 What I did:
-
--	Reading datasheet for Analog to Digital Converter 
-
--	Started code draft for the ADC 
+-Reading datasheet for Analog to Digital Converter 
+-Started code draft for the ADC 
 
 What’s next?
-
--	Testing of the Accelerometer with the code
+-Testing of the Accelerometer with the code
 
 Road Block:
-
--	Debugging of code 
+-Debugging of code 
 
 **Week: 10/25 – 10/31**
+
 What I did:
 -	Completed Homework 3
 -	Discussed housing model with team members
@@ -24,6 +21,7 @@ Road Block:
 -	Changes to the RGB LEDs to be discarded and use regular LEDs
 
 **Week: 11/1 – 11/7**
+
 What I did:
 -	Tested LEDs using a test code. Did not test with the multiplexers. Used microcontroller pins
 -	Decided to use two amber and two red LEDs
@@ -34,6 +32,7 @@ What’s next?
 Road Block:
 
 **Week: 11/8 – 11/14**
+
 What I did:
 -	Picked up 3d printed housing for our circuit. 
 -	Housing needs a hole for a switch. 
@@ -48,6 +47,7 @@ Road Block:
 
 
 **Week: 11/15 – 11/21**
+
 What I did:
 -	Finished writing code for microcontroller
 -	Obtained PCB board
@@ -61,6 +61,7 @@ What’s next?
 Road Block:
 
 **Week: 11/22 – 11/28**
+
 What I did:
 -	Completed homework 6
 -	Soldered all components
@@ -73,6 +74,7 @@ Road Block:
 -	Still waiting on the 3d print models 
 
 **Week: 11/28 – 12/5**
+
 What I did:
 -	Calibrated board 
 -	Check on 3d print housing model 
