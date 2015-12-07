@@ -6,5 +6,3 @@
 * [[Test Plan]]
 * [[Group Members]]
 * [[Homework]]
-* [[Sabin Progress Report]]
-* [[Christina Progress Report]]
