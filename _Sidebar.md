@@ -1,6 +1,6 @@
 * [[Product Design Specification]]
 * [[Project Schedule]]
-* [[Bill of Materials]]
+* [[Bill of Materials|https://docs.google.com/spreadsheets/d/1Dl54OnXA_9TEhsuUwMl0bjqYMawSBx1NYPySYZjY2b8/edit?usp=sharing]]
 * [[System Design and Modeling]]
 * [[Files]]
 * [[Test Plan]]
