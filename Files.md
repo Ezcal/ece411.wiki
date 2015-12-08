@@ -5,7 +5,7 @@
 
 [[LED Board Schematic | https://drive.google.com/file/d/0B6rKhpW_d-gnYWtSVzJvSmkzNWM/view?usp=sharing]]
 ## CAD 
-[[https://cloud.githubusercontent.com/assets/14936215/11141121/f9152ab0-8996-11e5-99b6-7bd07e78cba3.PNG]]
+[[https://cloud.githubusercontent.com/assets/14936215/11665260/43a257c0-9d9b-11e5-8a11-7f3d54b1b195.PNG]]
 
 [[Mainboard Layout | https://drive.google.com/file/d/0B6rKhpW_d-gnTTMweU1CbUJQZVE/view?usp=sharing]]
 
